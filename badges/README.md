@@ -20,13 +20,13 @@ All four packs carry the same 43 badges, groups and stamp patterns as `../mine_m
 
 - `images/kingsizew/` — full copy of the `badge-images/` tree from [kingsizew/badges](https://github.com/kingsizew/badges) (636 images), at commit `fdd3479bacf2232e431acda4b59b2858b509d2df`. Category folders are kept as upstream (`audio/`, `channels/`, `encoder/`, `imax/`, `language/`, `media-source/`, `quality/`, `resolution/`, `special-tags/`, `streaming/`, `subtitle/`, `visual/`).
 - `images/sweatycab/` — full copy of the `badges/` SVG set from [sweatycab/nuvio-minimalist-badges](https://github.com/sweatycab/nuvio-minimalist-badges) (88 files), at commit `8be5abd1660cc1a1e7c1a85ca3c646c5f15dbf8d`.
-- `images/custom/dolby-vision/` — the compact Dolby Vision badges made for these packs (white, 320 px high):
-  - `vision.png` — double-D mark + “Vision”
-  - `vision-hdr.png` — double-D mark + “Vision · HDR”
-  - `vision-hdr10.png` — double-D mark + “Vision · HDR10”
-  - `vision-hdr10plus.png` — double-D mark + “Vision · HDR10+”
+- `images/custom/dolby-vision/` — the compact Dolby Vision badges made for these packs (white, transparent background):
+  - `vision.png` — double-D mark + “VISION”
+  - `vision-hdr.png` — double-D mark + “VISION · HDR”
+  - `vision-hdr10.png` — double-D mark + “VISION · HDR10”
+  - `vision-hdr10plus.png` — double-D mark + “VISION · HDR10+”
 
-  The double-D mark and “Vision” wordmark are taken from `images/sweatycab/white-DV.svg` (which has no “Dolby” word); the HDR suffixes are set in Nuvio's Inter font.
+  Composed from the original kingsizew artwork: the double-D mark and the “VISION · HDR…” lettering are cropped from the corresponding `images/kingsizew/visual/dolby-vision*.png` badges (so the typography matches the original pack exactly), with the top “Dolby” line left out.
 
 ## Legacy files
 
