@@ -28,6 +28,8 @@ All packs start from the same 43 badges, groups and stamp patterns as the origin
 
 That makes 63 filters in 6 groups. Channels and the plain codec badges (DTS, DTS:X, DTS-ES, FLAC, OPUS, AAC) use the white (unsuffixed) images from `images/kingsizew/`. The six Dolby audio badges and the four HD DTS badges (DTS-HD, DTS-HD MA, DTS:X HD, DTS:X HD MA) use the reworked artwork in `images/custom/audio/` — the "Dolby" word removed, the DTS lockups set on one line, and a middle dot instead of the hyphen. All keep the same white bordered style as the other player badges.
 
+The TV player pack uses the stacked `-stacked` artwork for the two combined Dolby badges (`ATMOS · TRUEHD`, `ATMOS · DIGITAL+`): the double-D mark at the same size as the plain ATMOS badge, with the two text lines stacked inside the mark's height. The phone pack keeps the one-line versions. Both sets live in `images/custom/audio/`.
+
 The new patterns match the words Nuvio reports for the playing track, not Kingsize's invisible audio/channel stamps: the player's own audio codec tokens (`DD+` / `DDP` / `EAC3`, `DD` / `AC-3`, `TrueHD`, `Atmos`, `DTS`, `DTS-HD`, `DTS-HD MA`, `DTS:X`, `FLAC`, `OPUS`, `AAC`) and channel tokens (`2.0`, `5.1`, `7.1`), with the release filename as fallback. The formatter in use emits stamps for resolution, quality and visual tags only, so stamp-based audio rules would never match.
 
 ## Image folder
@@ -38,6 +40,7 @@ The new patterns match the words Nuvio reports for the playing track, not Kingsi
   - `dolby-atmos.png`, `dolby-atmos-truehd.png`, `dolby-atmos-digital-plus.png`, `dolby-truehd.png`, `dolby-digital.png`, `dolby-digital-plus.png` — the "Dolby" word removed: double-D mark plus the format lettering on one line, cropped from the matching kingsizew audio badges.
   - `dts-x-hd.png`, `dts-x-hd-ma.png` — one-line versions of the two-line kingsizew badges: rings + "dts" + the stylized X from `dts-x.png`, then a middle dot, HD and the light MA from the kingsizew `audio/dts-hd.png` / `audio/dts-hd-ma.png`.
   - `dts-hd.png`, `dts-hd-ma.png` — the kingsizew badges with the hyphen replaced by the same middle dot: rings + "dts", dot, HD (and the light MA).
+  - `dolby-atmos-truehd-stacked.png`, `dolby-atmos-digital-plus-stacked.png` — stacked versions used by the TV player pack: the double-D mark at the plain ATMOS badge's size, with "ATMOS" over "TRUEHD" / "DIGITAL+" fitted inside the mark's height. The one-line `dolby-atmos-truehd.png` / `dolby-atmos-digital-plus.png` stay for the phone pack and as rollback.
 - `images/custom/dolby-vision/` — badges made for these packs (our own artwork, not copied from an upstream repo; white, transparent background):
   - `vision.png` — double-D mark + “VISION”
   - `vision-hdr.png` — double-D mark + “VISION · HDR”
