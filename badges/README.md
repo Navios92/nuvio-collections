@@ -26,7 +26,7 @@ All packs start from the same 43 badges, groups and stamp patterns as the origin
 - **Audio** (`ga`): 16 badges from Kingsize's white v2 pack — `a-atmos-truehd`, `a-dtsx-hdma`, `a-atmos-ddplus`, `a-dtsx-hd`, `a-at`, `a-dtsx`, `a-th`, `a-dtsma`, `a-flac`, `a-dtshd`, `a-dp`, `gv-dts-es`, `a-dts`, `a-opus`, `a-dd`, `a-aac`
 - **Channels** (`gc`): 4 badges — `ch-71`, `ch-61`, `ch-51`, `ch-20`
 
-That makes 63 filters in 6 groups. Channels and the plain codec badges (DTS, DTS-HD, DTS-HD MA, DTS:X, DTS-ES, FLAC, OPUS, AAC) use the white (unsuffixed) images from `images/kingsizew/`. The six Dolby audio badges and the two combined DTS badges (DTS:X HD, DTS:X HD MA) use the reworked artwork in `images/custom/audio/` — the "Dolby" word removed and the DTS lockups set on one line. All keep the same white bordered style as the other player badges.
+That makes 63 filters in 6 groups. Channels and the plain codec badges (DTS, DTS:X, DTS-ES, FLAC, OPUS, AAC) use the white (unsuffixed) images from `images/kingsizew/`. The six Dolby audio badges and the four HD DTS badges (DTS-HD, DTS-HD MA, DTS:X HD, DTS:X HD MA) use the reworked artwork in `images/custom/audio/` — the "Dolby" word removed, the DTS lockups set on one line, and a middle dot instead of the hyphen. All keep the same white bordered style as the other player badges.
 
 The new patterns match the words Nuvio reports for the playing track, not Kingsize's invisible audio/channel stamps: the player's own audio codec tokens (`DD+` / `DDP` / `EAC3`, `DD` / `AC-3`, `TrueHD`, `Atmos`, `DTS`, `DTS-HD`, `DTS-HD MA`, `DTS:X`, `FLAC`, `OPUS`, `AAC`) and channel tokens (`2.0`, `5.1`, `7.1`), with the release filename as fallback. The formatter in use emits stamps for resolution, quality and visual tags only, so stamp-based audio rules would never match.
 
@@ -36,7 +36,8 @@ The new patterns match the words Nuvio reports for the playing track, not Kingsi
 - `images/sweatycab/` — full copy of the `badges/` SVG set from [sweatycab/nuvio-minimalist-badges](https://github.com/sweatycab/nuvio-minimalist-badges) (88 files), at commit `8be5abd1660cc1a1e7c1a85ca3c646c5f15dbf8d`.
 - `images/custom/audio/` — reworked audio badges used by the player v2 packs (white, transparent background, composed from the kingsizew artwork):
   - `dolby-atmos.png`, `dolby-atmos-truehd.png`, `dolby-atmos-digital-plus.png`, `dolby-truehd.png`, `dolby-digital.png`, `dolby-digital-plus.png` — the "Dolby" word removed: double-D mark plus the format lettering on one line, cropped from the matching kingsizew audio badges.
-  - `dts-x-hd.png`, `dts-x-hd-ma.png` — one-line versions of the two-line kingsizew badges: rings + "dts" + the stylized X from `dts-x.png`, then a middle dot, HD and the light MA from `dts-hd.png` / `dts-hd-ma.png`.
+  - `dts-x-hd.png`, `dts-x-hd-ma.png` — one-line versions of the two-line kingsizew badges: rings + "dts" + the stylized X from `dts-x.png`, then a middle dot, HD and the light MA from the kingsizew `audio/dts-hd.png` / `audio/dts-hd-ma.png`.
+  - `dts-hd.png`, `dts-hd-ma.png` — the kingsizew badges with the hyphen replaced by the same middle dot: rings + "dts", dot, HD (and the light MA).
 - `images/custom/dolby-vision/` — badges made for these packs (our own artwork, not copied from an upstream repo; white, transparent background):
   - `vision.png` — double-D mark + “VISION”
   - `vision-hdr.png` — double-D mark + “VISION · HDR”
