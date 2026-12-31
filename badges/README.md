@@ -13,7 +13,7 @@ Badge packs and artwork for Nuvio. Everything a pack needs lives in this reposit
 | Phone | Player badges | `packs/phone/player.json` | logo + “Vision” and the HDR variant after it (HDR / HDR10 / HDR10+) |
 | Phone | Player badges (v2) | `packs/phone/player-v2.json` | logo + “Vision” and the HDR variant after it (HDR / HDR10 / HDR10+) |
 
-All packs carry the same 43 badges, groups and stamp patterns as the original Kingsize v2 packs. The only filter change is the `imageURL` on the four Dolby Vision filters (`a-dv`, `v-dv-hdr`, `v-dv-hdr10`, `v-dv-hdr10p`).
+All packs start from the same 43 badges, groups and stamp patterns as the original Kingsize v2 packs; the only change to those filters is the `imageURL` on the four Dolby Vision filters (`a-dv`, `v-dv-hdr`, `v-dv-hdr10`, `v-dv-hdr10p`). The player v2 packs keep those 43 and append 20 audio and channel badges (see below).
 
 - `tv/streams.json` and `phone/streams.json` are coloured stream-list packs.
 - `tv/player.json` and `phone/player.json` are white mono player packs.
@@ -26,7 +26,7 @@ All packs carry the same 43 badges, groups and stamp patterns as the original Ki
 - **Audio** (`ga`): 16 badges from Kingsize's white v2 pack — `a-atmos-truehd`, `a-dtsx-hdma`, `a-atmos-ddplus`, `a-dtsx-hd`, `a-at`, `a-dtsx`, `a-th`, `a-dtsma`, `a-flac`, `a-dtshd`, `a-dp`, `gv-dts-es`, `a-dts`, `a-opus`, `a-dd`, `a-aac`
 - **Channels** (`gc`): 4 badges — `ch-71`, `ch-61`, `ch-51`, `ch-20`
 
-That makes 63 filters in 6 groups. The images are the white (unsuffixed) versions from `images/kingsizew/audio/` and `images/kingsizew/channels/`, with the same white bordered style as the other player badges.
+That makes 63 filters in 6 groups. Channels and the plain codec badges (DTS, DTS-HD, DTS-HD MA, DTS:X, DTS-ES, FLAC, OPUS, AAC) use the white (unsuffixed) images from `images/kingsizew/`. The six Dolby audio badges and the two combined DTS badges (DTS:X HD, DTS:X HD MA) use the reworked artwork in `images/custom/audio/` — the "Dolby" word removed and the DTS lockups set on one line. All keep the same white bordered style as the other player badges.
 
 The new patterns match the words Nuvio reports for the playing track, not Kingsize's invisible audio/channel stamps: the player's own audio codec tokens (`DD+` / `DDP` / `EAC3`, `DD` / `AC-3`, `TrueHD`, `Atmos`, `DTS`, `DTS-HD`, `DTS-HD MA`, `DTS:X`, `FLAC`, `OPUS`, `AAC`) and channel tokens (`2.0`, `5.1`, `7.1`), with the release filename as fallback. The formatter in use emits stamps for resolution, quality and visual tags only, so stamp-based audio rules would never match.
 
@@ -34,6 +34,9 @@ The new patterns match the words Nuvio reports for the playing track, not Kingsi
 
 - `images/kingsizew/` — full copy of the `badge-images/` tree from [kingsizew/badges](https://github.com/kingsizew/badges) (636 images), at commit `fdd3479bacf2232e431acda4b59b2858b509d2df`. Category folders are kept as upstream (`audio/`, `channels/`, `encoder/`, `imax/`, `language/`, `media-source/`, `quality/`, `resolution/`, `special-tags/`, `streaming/`, `subtitle/`, `visual/`).
 - `images/sweatycab/` — full copy of the `badges/` SVG set from [sweatycab/nuvio-minimalist-badges](https://github.com/sweatycab/nuvio-minimalist-badges) (88 files), at commit `8be5abd1660cc1a1e7c1a85ca3c646c5f15dbf8d`.
+- `images/custom/audio/` — reworked audio badges used by the player v2 packs (white, transparent background, composed from the kingsizew artwork):
+  - `dolby-atmos.png`, `dolby-atmos-truehd.png`, `dolby-atmos-digital-plus.png`, `dolby-truehd.png`, `dolby-digital.png`, `dolby-digital-plus.png` — the "Dolby" word removed: double-D mark plus the format lettering on one line, cropped from the matching kingsizew audio badges.
+  - `dts-x-hd.png`, `dts-x-hd-ma.png` — one-line versions of the two-line kingsizew badges: rings + "dts" + the stylized X from `dts-x.png`, then a middle dot, HD and the light MA from `dts-hd.png` / `dts-hd-ma.png`.
 - `images/custom/dolby-vision/` — badges made for these packs (our own artwork, not copied from an upstream repo; white, transparent background):
   - `vision.png` — double-D mark + “VISION”
   - `vision-hdr.png` — double-D mark + “VISION · HDR”
