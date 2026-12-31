@@ -8,13 +8,27 @@ Badge packs and artwork for Nuvio. Everything a pack needs lives in this reposit
 | --- | --- | --- | --- |
 | TV | Stream list (Fusion badge URL) | `packs/tv/streams.json` | logo + “Vision” for every DV file, with or without HDR |
 | TV | Player badges | `packs/tv/player.json` | logo + “Vision” for every DV file, with or without HDR |
+| TV | Player badges (v2) | `packs/tv/player-v2.json` | logo + “Vision” for every DV file, with or without HDR |
 | Phone | Stream list (Fusion badge URL) | `packs/phone/streams.json` | logo + “Vision” and the HDR variant after it (HDR / HDR10 / HDR10+) |
 | Phone | Player badges | `packs/phone/player.json` | logo + “Vision” and the HDR variant after it (HDR / HDR10 / HDR10+) |
+| Phone | Player badges (v2) | `packs/phone/player-v2.json` | logo + “Vision” and the HDR variant after it (HDR / HDR10 / HDR10+) |
 
-All four packs carry the same 43 badges, groups and stamp patterns as the original Kingsize v2 packs. The only filter change is the `imageURL` on the four Dolby Vision filters (`a-dv`, `v-dv-hdr`, `v-dv-hdr10`, `v-dv-hdr10p`).
+All packs carry the same 43 badges, groups and stamp patterns as the original Kingsize v2 packs. The only filter change is the `imageURL` on the four Dolby Vision filters (`a-dv`, `v-dv-hdr`, `v-dv-hdr10`, `v-dv-hdr10p`).
 
 - `tv/streams.json` and `phone/streams.json` are coloured stream-list packs.
 - `tv/player.json` and `phone/player.json` are white mono player packs.
+- `tv/player-v2.json` and `phone/player-v2.json` are white mono player packs with the audio codec and audio channel badges added (see below).
+
+### Player packs v2 (audio codec + audio channels)
+
+`packs/tv/player-v2.json` and `packs/phone/player-v2.json` are new versions of the white mono player packs, for the player badge slot only — the stream-list packs are unchanged. They keep the same 43 badges as `player.json` and append the Kingsize audio codec and channel badges at the end:
+
+- **Audio** (`ga`): 16 badges from Kingsize's white v2 pack — `a-atmos-truehd`, `a-dtsx-hdma`, `a-atmos-ddplus`, `a-dtsx-hd`, `a-at`, `a-dtsx`, `a-th`, `a-dtsma`, `a-flac`, `a-dtshd`, `a-dp`, `gv-dts-es`, `a-dts`, `a-opus`, `a-dd`, `a-aac`
+- **Channels** (`gc`): 4 badges — `ch-71`, `ch-61`, `ch-51`, `ch-20`
+
+That makes 63 filters in 6 groups. The images are the white (unsuffixed) versions from `images/kingsizew/audio/` and `images/kingsizew/channels/`, with the same white bordered style as the other player badges.
+
+The new patterns match the words Nuvio reports for the playing track, not Kingsize's invisible audio/channel stamps: the player's own audio codec tokens (`DD+` / `DDP` / `EAC3`, `DD` / `AC-3`, `TrueHD`, `Atmos`, `DTS`, `DTS-HD`, `DTS-HD MA`, `DTS:X`, `FLAC`, `OPUS`, `AAC`) and channel tokens (`2.0`, `5.1`, `7.1`), with the release filename as fallback. The formatter in use emits stamps for resolution, quality and visual tags only, so stamp-based audio rules would never match.
 
 ## Image folder
 
